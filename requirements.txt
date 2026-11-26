@@ -1,0 +1,1 @@
+# No third-party dependencies. Python includes tkinter on standard Windows installations.
